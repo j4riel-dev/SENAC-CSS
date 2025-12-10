@@ -1,0 +1,14 @@
+/*
+* seletor de tag: seleciona os elementos com a tag especificada.
+* seletor de classe: seleciona todos os elementos com a classe especificada.
+*seletor de id: seleciona o elemento com o id espesificado.
+*/
+h1 {
+    Color: blue; 
+}   
+.titulo {
+    color: green;
+}
+#subtitulo {
+    color: red;
+}
